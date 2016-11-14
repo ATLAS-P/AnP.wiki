@@ -6,3 +6,4 @@
 ### [[First Workshop|First Workshop]]
 **Exercises**
 * [[Guess the Number, Reversed | Guess the Number, Reversed]]
+* [[Binary Search | Binary Search]]
