@@ -1,5 +1,7 @@
 For this exercise, write a program that implements a binary search algorithm to find a value in a list of integers.
 
+Wondering what binary search is? Take a look at the following page: [https://www.khanacademy.org/computing/computer-science/algorithms/binary-search/a/binary-search](https://www.khanacademy.org/computing/computer-science/algorithms/binary-search/a/binary-search).
+
 The program will first receive the integer that it needs to find in the array. Secondly, it will receive the number of values in the array. Then, it will receive all the values, which will be sorted. For example:
 
 ```py
