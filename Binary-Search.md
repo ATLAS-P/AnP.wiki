@@ -7,7 +7,7 @@ The program will first receive the integer that it needs to find in the array. S
 ```py
 43    # The number to find
 5     # The number of values in the array
-19
+19    # Now, 5 sorted values...
 21
 43    # There it is, index 2
 53
