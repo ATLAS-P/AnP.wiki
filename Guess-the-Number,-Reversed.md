@@ -2,7 +2,7 @@
 
 Last year, during the *Introduction to Python* course, you might have written a game in which the user had to guess a computer. Your program would tell the user to guess either higher or lower, depending on the guess, until the user guessed the right number.
 
-For this exercise, we would like you to write the reversed version of this game. In this game, the user keeps a number between 1 and *N* (both included) in mind, which the computer has to guess. As a response to the computer's guesses, the user gives one of the following inputs:
+For this exercise, we would like you to write the reversed version of this game. In this game, the user keeps a number between 1 and `N` (both included) in mind, which the computer has to guess. As a response to the computer's guesses, the user gives one of the following inputs:
 * `l` (the number is lower than the guess)
 * `h` (the number is higher than the guess)
 * `c` (the computer guessed the number correctly)
