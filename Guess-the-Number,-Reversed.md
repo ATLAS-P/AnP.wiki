@@ -18,7 +18,7 @@ Start your Python file with
 N = int(input())
 ```
 
-to set *N*.
+to set `N`. The program should guess numbers between 1 and this `N`.
 
 # Example
 Input:
